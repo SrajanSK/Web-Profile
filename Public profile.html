@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy"
+  content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2a0b1a">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="index, follow">
+<title>Srajan Shukla | Connect, Collaborate & Grow</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+  --burgundy: #2a0b1a;
+  --gold: #c9a66a;
+  --light-gold: #e2c58e;
+  --pink: #d9a6ba;
+  --cream: #f8f0e4;
+}
+
+html {
+  min-height: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 22px 14px;
+  overflow-x: hidden;
+  color: var(--cream);
+  font-family: Arial, sans-serif;
+  background: radial-gradient(
+    ellipse at top,
+    #642440,
+    #2a0b1a 60%,
+    #160710
+  );
+}
+
+.card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  max-width: 420px;
+  padding: 34px 25px 30px;
+  text-align: center;
+  border: 1px solid #c9a66a88;
+  border-radius: 26px;
+  background: rgba(25, 8, 16, .96);
+  box-shadow: 0 24px 70px #10040b99;
+}
+
+.card > *:not(.tree):not(.petal) {
+  position: relative;
+  z-index: 2;
+}
+
+.tree {
+  position: absolute;
+  z-index: 1;
+  top: 8px;
+  left: 4px;
+  width: clamp(85px, 29%, 125px);
+  height: auto;
+  opacity: .85;
+  pointer-events: none;
+}
+
+.profile {
+  display: block;
+  width: clamp(92px, 29vw, 112px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 28%;
+  margin: 24px auto 18px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  box-shadow: 0 0 0 5px #c9a66a20;
+  pointer-events: none;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+h1 {
+  font: 500 clamp(27px, 7vw, 34px) Georgia, serif;
+  margin: 12px 0;
+}
+
+h2 {
+  color: var(--light-gold);
+  font: 500 clamp(18px, 5vw, 22px) Georgia, serif;
+  line-height: 1.4;
+  margin: 12px 0;
+}
+
+.description {
+  color: #d6c8ce;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 12px 0 25px;
+}
+
+.social-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 54px;
+  padding: 15px 18px;
+  margin: 13px 0;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  transition: transform .2s ease;
+}
+
+.instagram {
+  color: #2a0b1a;
+  background: linear-gradient(135deg, #e2c58e, #b58a4d);
+}
+
+.linkedin {
+  color: var(--cream);
+  border: 1px solid #b58a4d;
+  background: #ffffff08;
+}
+
+.social-button:active {
+  transform: scale(.98);
+}
+
+.social-button:focus-visible {
+  outline: 3px solid var(--light-gold);
+  outline-offset: 4px;
+}
+
+footer {
+  margin-top: 26px;
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+.petal {
+  position: absolute;
+  z-index: 1;
+  width: 9px;
+  height: 13px;
+  border-radius: 70% 30% 70% 30%;
+  background: #e9b8cb;
+  opacity: .6;
+  pointer-events: none;
+  animation: fall 9s linear infinite;
+}
+
+.p1 { left: 15%; top: 15%; }
+.p2 { left: 85%; top: 25%; animation-delay: -3s; }
+.p3 { left: 25%; top: 65%; animation-delay: -5s; }
+.p4 { left: 75%; top: 75%; animation-delay: -2s; }
+.p5 { left: 55%; top: 10%; animation-delay: -6s; }
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10px) rotate(0);
+    opacity: 0;
+  }
+  20% { opacity: .7; }
+  100% {
+    transform: translateY(100px) rotate(240deg);
+    opacity: 0;
+  }
+}
+
+@media(max-width:360px) {
+  .card { padding: 25px 17px; }
+  .tree { width: 85px; }
+  .description { font-size: 13px; }
+  footer { letter-spacing: 1.4px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+
+<svg class="tree" viewBox="0 0 130 155"
+     fill="none" aria-hidden="true">
+  <path d="M25 150 Q65 110 55 75 Q45 50 25 35
+    M55 90 Q85 70 95 35
+    M52 75 Q75 55 73 20
+    M42 105 L20 90 M75 70 L105 65"
+    stroke="#b58a4d" stroke-width="3"
+    stroke-linecap="round"/>
+  <g fill="#d9a6ba" stroke="#c9a66a" stroke-width=".7">
+    <circle cx="25" cy="30" r="13"/>
+    <circle cx="42" cy="23" r="12"/>
+    <circle cx="55" cy="37" r="13"/>
+    <circle cx="32" cy="48" r="12"/>
+    <circle cx="73" cy="20" r="13"/>
+    <circle cx="88" cy="28" r="12"/>
+    <circle cx="76" cy="43" r="13"/>
+    <circle cx="96" cy="37" r="12"/>
+    <circle cx="107" cy="50" r="11"/>
+  </g>
+  <g fill="#e4c58e">
+    <circle cx="38" cy="32" r="2.5"/>
+    <circle cx="76" cy="29" r="2.5"/>
+    <circle cx="96" cy="45" r="2.5"/>
+  </g>
+</svg>
+
+<span class="petal p1"></span>
+<span class="petal p2"></span>
+<span class="petal p3"></span>
+<span class="petal p4"></span>
+<span class="petal p5"></span>
+
+<img class="profile"
+     src="Profile.png"
+     alt="Srajan Shukla"
+     draggable="false"
+     >
+
+<div class="eyebrow">LET'S CONNECT</div>
+
+<h1>Srajan Shukla</h1>
+
+<h2>Connect, Collaborate &amp; Grow</h2>
+
+<p class="description">
+  Let's connect, share ideas, collaborate
+  and create something meaningful together.
+</p>
+
+<a class="social-button instagram"
+   href="https://www.instagram.com/itz_last_monarch_s"
+   target="_blank"
+   rel="noopener noreferrer">
+  ◎ Instagram
+</a>
+
+<a class="social-button linkedin"
+   href="https://www.linkedin.com/in/srajan-sk"
+   target="_blank"
+   rel="noopener noreferrer">
+  in LinkedIn
+</a>
+
+<footer>CONNECT · COLLABORATE · GROW</footer>
+
+</main>
+
+
+
+</body>
+</html>
